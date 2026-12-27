@@ -98,6 +98,18 @@ export default function Contact() {
 							<div className="d-flex align-items-center mb-3 position-relative d-inline-flex">
 								<div className="d-inline-block">
 									<div className="icon-flip flex-nowrap icon-shape icon-xxl border border-1 rounded-3 bg-3">
+										<i className="ri-whatsapp-fill text-primary-2 fs-26" />
+									</div>
+								</div>
+								<div className="ps-3 h-100">
+									<span className="text-400 fs-6">WhatsApp</span>
+									<h6 className="mb-0">Send a message</h6>
+								</div>
+								<a href="https://wa.me/358417225412" className="position-absolute top-0 start-0 w-100 h-100" target="_blank" rel="noopener noreferrer" aria-label="Message Tanveer Khan on WhatsApp" />
+							</div>
+							<div className="d-flex align-items-center mb-3 position-relative d-inline-flex">
+								<div className="d-inline-block">
+									<div className="icon-flip flex-nowrap icon-shape icon-xxl border border-1 rounded-3 bg-3">
 										<i className="ri-mail-fill text-primary-2 fs-26" />
 									</div>
 								</div>
@@ -117,7 +129,7 @@ export default function Contact() {
 									<span className="text-400 fs-6">Github</span>
 									<h6 className="mb-0">https://github.com/Shadhin004</h6>
 								</div>
-								<a href="skype:SKYPENAME?add" className="position-absolute top-0 start-0 w-100 h-100" />
+								<a href="https://github.com/Shadhin004" className="position-absolute top-0 start-0 w-100 h-100" target="_blank" rel="noopener noreferrer" aria-label="Visit Tanveer Khan on GitHub" />
 							</div>
 							<div className="d-flex align-items-center mb-3 position-relative d-inline-flex">
 								<div className="d-inline-block">

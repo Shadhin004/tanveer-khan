@@ -1,11 +1,25 @@
 import nodemailer from "nodemailer";
 
 export async function POST(req) {
-  if (req.method !== "POST") {
-    return new Response(JSON.stringify({ message: "Method not allowed" }), { status: 405 });
+  let body;
+
+  try {
+    body = await req.json();
+  } catch {
+    return new Response(JSON.stringify({ success: false, message: "Invalid request body" }), {
+      status: 400,
+      headers: { "Content-Type": "application/json" },
+    });
   }
 
-  const { name, email, phone, subject, message } = req.body;
+  const { name, email, phone, subject, message } = body;
+
+  if (!name || !email || !phone || !subject || !message) {
+    return new Response(JSON.stringify({ success: false, message: "All fields are required" }), {
+      status: 400,
+      headers: { "Content-Type": "application/json" },
+    });
+  }
 
   try {
     // Configure transporter (use your email service or SMTP)
